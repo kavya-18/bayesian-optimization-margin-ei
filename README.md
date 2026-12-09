@@ -4,13 +4,13 @@ I tested whether asking for larger improvements early in Bayesian optimization h
 
 This IENG 681 project at West Virginia University compared the proposed method with random search, Probability of Improvement, standard EI, and Lower Confidence Bound. The main study used five synthetic benchmarks and 20 paired replications per benchmark, for 500 method runs. Within each replication, all methods shared the same starting points.
 
-![Convergence across the five benchmark functions](figures/convergence.png)
+![Convergence across the five benchmark functions](convergence.png)
 
 ## Results
 
 The decreasing margin did not consistently improve final simple regret. It finished behind the strongest observed baseline on Branin and both Hartmann benchmarks after adjustment for multiple comparisons. It had the lowest observed median on Rastrigin, while the paired comparison against LCB was inconclusive.
 
-The [report](IENG681_Final_Report_Kavya_Parige_Expanded.pdf) includes the full results, sensitivity analysis, and proofs about how the margin changes acquisition scores on the same fitted model.
+The [report](IENG681_Final_Report_Kavya_Parige.pdf) includes the full results, sensitivity analysis, and proofs about how the margin changes acquisition scores on the same fitted model.
 
 ## Reproduce the results
 
